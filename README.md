@@ -68,7 +68,6 @@ lactase_milk_analysis.ipynb   full analysis, with explanations
 
 **Run it:** `pip install pandas numpy scipy matplotlib jupyter`, then open the notebook and run all cells.
 
-**Presentation:** [Original class presentation (6 min)](VIDEO_LINK_HERE)
 
 ## References
 
